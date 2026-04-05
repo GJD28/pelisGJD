@@ -899,7 +899,60 @@ imagen: {
     "Superhéroes"
   ]
 },
+{
+  id: "pozos-de-ambicion-2007",
+  seccion: "criticas",
+  titulo: "Pozos de ambición",
+  autor: "Sergio Valdés",
+  fecha_publicacion: "01/04/2026",
+  director: "Paul Thomas Anderson",
+  año: 2007,
+  nota: 4.5,
+  destacada: false,
+  imagen: {
+    src: "pozos-de-ambicion.png",
+    alt: "Pozos de ambición (2007), dirigida por Paul Thomas Anderson"
+  },
+  entradilla: "Una obra que construye sentido desde la imagen, el tiempo y la acumulación, siguiendo el ascenso y la erosión de un personaje devorado por su propia ambición.",
+  contenido: [
 
+{ tipo: "texto", valor: "El arranque de Pozos de ambición deja claro el tipo de película que es. Un hombre cava en soledad, se rompe el cuerpo, se arrastra, y la película decide quedarse ahí, observando, sosteniendo el tiempo sin apoyos. Ese inicio define al personaje y marca el tono de todo lo que viene después: una obra que construye sentido desde la imagen, desde la duración y desde la acumulación de gestos. Paul Thomas Anderson coloca al espectador dentro de ese ritmo desde el primer momento y mantiene esa apuesta hasta el final." },
+
+{ tipo: "texto", valor: "El recorrido de Daniel Plainview se articula como un proceso de expansión constante. La película avanza a través de la acumulación de poder, de dinero y de control, y en ese mismo movimiento introduce una erosión progresiva del personaje. Cada paso adelante tiene un coste, y ese desgaste se integra en la narración sin necesidad de poner señales luminosas a su alrededor. Las elipsis y los saltos temporales refuerzan esa sensación de avance imparable, dejando claro que lo fundamental en este caso no es tanto lo que pasa sino cómo esos sucesos se van depositando en el personaje con el paso del tiempo." },
+
+{ tipo: "texto", valor: "En ese centro aparece Daniel Day-Lewis con una interpretación que define la película desde dentro. Su Daniel Plainview se construye desde el exceso, desde una presencia física y vocal muy marcada, pero siempre integrada en el mundo que lo rodea. Cada gesto, cada pausa y cada estallido responden a una lógica interna muy precisa. La interpretación se mueve en un terreno cercano a lo operístico y, aun así, mantiene una coherencia que la hace creíble en todo momento." },
+
+{ tipo: "texto", valor: "El trabajo de casting entiende perfectamente esa energía y la articula a su alrededor. La película encuentra equilibrio en la forma en la que organiza las presencias. Paul Dano compone un Eli Sunday que introduce una tensión distinta, más inestable, más incómoda, y el enfrentamiento entre ambos se construye desde esa diferencia. La relación entre los personajes se convierte en uno de los motores principales del relato, sosteniendo gran parte de su fuerza." },
+
+{ tipo: "texto", valor: "La dirección de Anderson aparece aquí en un momento especialmente afinado. Su cine, que en otras ocasiones se apoya en el movimiento y en la coralidad, encuentra en esta película una forma más concentrada. El encuadre, la duración de los planos y la organización del espacio y del tempo narrativo construyen una sensación de control que atraviesa toda la obra. Esa precisión formal acompaña la evolución del personaje y refuerza la coherencia del conjunto." },
+
+{ tipo: "texto", valor: "La música de Jonny Greenwood introduce una tensión constante que se integra en la imagen de forma orgánica. Su presencia añade una capa de inquietud que acompaña el desarrollo de la historia y que refuerza la sensación de inestabilidad. El sonido se convierte en un elemento activo dentro de la narración, ampliando el alcance de lo que se muestra en pantalla." },
+
+{ tipo: "texto", valor: "La película articula una mirada muy clara sobre el progreso entendido como acumulación. El petróleo funciona como motor económico y como símbolo de una forma de relación con el entorno y con los demás. Plainview se define a través de la extracción, del control y de la imposición de su voluntad, y la película integra esa lógica en cada una de sus decisiones narrativas. Hay una parte que funciona por el hecho de que todos (por lo menos los que somos de pueblo) conocemos a un par de Plainviews (a escala) e identificamos aquello de la acumulación como vicio, como adicción, y no como un fin como tal." },
+
+{ tipo: "texto", valor: "Dentro de la filmografía de Paul Thomas Anderson, esta es la obra que alcanza un mayor nivel de cohesión. Puede haber otras películas suyas que conecten de forma más directa desde lo emocional o que resulten más cercanas en determinados aspectos, pero aquí todas sus herramientas se alinean con una precisión perfecta. La construcción del personaje, la puesta en escena y el uso del tiempo forman un conjunto especialmente sólido." },
+
+{ tipo: "texto", valor: "El tramo final lleva esa lógica hasta su límite. La película empuja al personaje hacia un punto donde todas sus decisiones encuentran una consecuencia clara. El desenlace se siente como una prolongación natural de todo lo anterior, manteniendo la coherencia que define la obra desde el inicio." },
+
+{ tipo: "texto", valor: "Pozos de ambición se sostiene como una película de una ambición poco frecuente, construida desde una idea muy clara y desarrollada con una precisión notable. La interpretación de Daniel Day-Lewis ocupa el centro de esa construcción, integrada en un conjunto que potencia cada uno de sus matices y que le permite desplegar todo su alcance." }
+
+  ],
+
+  etiquetas: [
+    "Paul Thomas Anderson",
+    "Daniel Day-Lewis",
+    "Paul Dano",
+    "Robert Elswit",
+    "Jonny Greenwood",
+    "Paramount Pictures",
+    "Miramax",
+    "Estados Unidos",
+    "2007",
+    "Drama"
+  ]
+},
+
+   
 /* =========================
    TORRENTE PRESIDENTE
    ========================= */
