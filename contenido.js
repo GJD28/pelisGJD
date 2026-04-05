@@ -1238,6 +1238,63 @@ imagen: {
     "Estados Unidos"
   ]
 },
+
+{
+  id: "ahora-me-ves-2013",
+  seccion: "criticas",
+  titulo: "Ahora me ves",
+  autor: "Germán Juncosa",
+  fecha_publicacion: "30/03/2026",
+  director: "Louis Leterrier",
+  año: 2013,
+  nota: 3,
+  destacada: false,
+  imagen: {
+    src: "ahora-me-ves.png",
+    alt: "Ahora me ves (2013), dirigida por Louis Leterrier"
+  },
+  entradilla: "Un thriller que se apoya en el espectáculo y el ritmo para sostener su propuesta, donde el truco puede intuirse pero el efecto sigue funcionando.",
+  contenido: [
+
+{ tipo: "texto", valor: "El truco funciona mientras no miras las manos. Ahora me ves planta los pies ahí, en un espacio que permite que la película avance con ritmo, con seguridad y con una puesta en escena pensada para que el espectador entre en el juego sin demasiadas preguntas. La sensación inicial es la de estar ante un entretenimiento bien calibrado, uno de esos thrillers ligeros que confían en su capacidad para sostener la atención a base de ingenio y movimiento constante." },
+
+{ tipo: "texto", valor: "La premisa tiene fuerza y está bien explotada. Un grupo de magos que utiliza el espectáculo como tapadera para ejecutar robos imposibles, un agente del FBI que intenta anticiparse a sus movimientos y una estructura basada en la acumulación de trucos que van empujando el relato hacia delante. La película entiende muy bien su terreno y se mueve en él con soltura. No hay tiempos muertos ni desvíos innecesarios. Todo está orientado a mantener al espectador dentro del mecanismo." },
+
+{ tipo: "texto", valor: "El reparto acompaña con eficacia ese planteamiento. Jesse Eisenberg aporta el tono exacto gracias a su siempre particular forma de actuar, que aquí encaja con la idea de fondo y forma del personaje, mientras Woody Harrelson introduce una energía más suelta que equilibra el conjunto. Isla Fisher y Dave Franco completan el grupo con solvencia, y en el otro lado Mark Ruffalo y Mélanie Laurent sostienen la investigación con una dinámica funcional. Morgan Freeman y Michael Caine aportan presencia y oficio, reforzando esa sensación de espectáculo bien armado." },
+
+{ tipo: "texto", valor: "La película se apoya constantemente en la sorpresa como motor narrativo. Los giros aparecen con frecuencia y, en muchos casos, se anticipan con cierta facilidad. El espectador puede intuir parte del mecanismo y ver cómo se construye el truco antes de que se complete. Aun así, el recorrido mantiene el interés porque la ejecución está bien medida y el ritmo no decae. La película entiende que su fuerza está en el efecto, en cómo presenta cada movimiento más que en la solidez absoluta de lo que lo sostiene." },
+
+{ tipo: "texto", valor: "El tramo final recoge todo ese planteamiento y lo lleva hacia el llamado “prestigio”, esa revelación que da sentido al conjunto. La resolución tiene impacto, funciona dentro de las reglas que la propia película ha establecido y consigue cerrar el recorrido con una sensación de espectáculo cumplido. Puede haber fisuras si uno se detiene a analizar cada pieza, o incluso sin detenerse demasiado, pero el conjunto mantiene una coherencia suficiente como para que el efecto no se rompa." },
+
+{ tipo: "texto", valor: "Ahora me ves no es un thriller especialmente profundo ni busca serlo. Funciona como entretenimiento ágil, apoyado en su ritmo, en su estructura de trucos encadenados y en una puesta en escena que sabe cómo mantener la atención. Se pueden ver las costuras en varios momentos, pero la película compensa esas debilidades con una ejecución eficaz que sostiene el conjunto y que, además, funciona como manto para esconder los engranajes al espectador medio, ese espectador menos exigente." },
+
+{ tipo: "texto", valor: "Al final, el truco se deja ver, pero el efecto sigue funcionando. Y en una película construida alrededor de esa idea, eso termina siendo suficiente." }
+
+  ],
+
+  etiquetas: [
+    "Louis Leterrier",
+    "Ed Solomon",
+    "Boaz Yakin",
+    "Edward Ricourt",
+    "Jesse Eisenberg",
+    "Woody Harrelson",
+    "Isla Fisher",
+    "Dave Franco",
+    "Mark Ruffalo",
+    "Mélanie Laurent",
+    "Morgan Freeman",
+    "Michael Caine",
+    "Larry Fong",
+    "Brian Tyler",
+    "Summit Entertainment",
+    "K/O Paper Products",
+    "Estados Unidos",
+    "2013",
+    "Thriller",
+    "Crimen"
+  ]
+},
    
   /* =========================
      NINJA SCROLL
